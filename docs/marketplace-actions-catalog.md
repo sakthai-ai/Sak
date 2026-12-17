@@ -1,7 +1,7 @@
 # GitHub Marketplace Actions Catalog & Security Standards
 
-**Status:** Adopted  
-**Standard:** OpenSSF Scorecard Immutable Commit SHA Pinning  
+**Status:** Adopted
+**Standard:** OpenSSF Scorecard Immutable Commit SHA Pinning
 **Enforcement:** Automated tests (`tests/test_marketplace_actions.py`) & workflow permissions linter
 
 ---
@@ -26,7 +26,6 @@ To prevent supply-chain attacks (such as tag mutation, compromised upstream acco
 | **Wiki Sync** | [`Andrew-Chen-Wang/github-wiki-action`](https://github.com/Andrew-Chen-Wang/github-wiki-action) | `v5` | `1bbb4280446f9630e8e21a18012cbacf3b0f992e` | `contents: write` | Syncs in-repo Markdown (`docs/`) to GitHub Wiki (`.wiki.git`) |
 | **Branch Sync** | [`connor-baer/action-sync-branch`](https://github.com/connor-baer/action-sync-branch) | `v2` | `f5d20b6a6944c70909c187b558313dfc1d8daa48` | `contents: write`, `pull-requests: write` | Auto-syncs branches / opens catch-up PRs on merge |
 | **Markdown Autodocs** | [`dineshsonachalam/markdown-autodocs`](https://github.com/dineshsonachalam/markdown-autodocs) | `v1.0.7` | `6596b4a049f087c7abe84cc7457e2c53652df810` | `contents: read` / `write` | Injects code blocks, JSON tables, and workflow artifacts into Markdown |
-| **PR Comment Trigger** | [`Khan/pull-request-comment-trigger`](https://github.com/Khan/pull-request-comment-trigger) | `v1.1.0` | `edab8d9ba7759221187ef7120592a6fbfada0d18` | `pull-requests: read`, `issues: write` | Detects slash commands or keyword triggers in PR comments |
 | **Deployment Action** | [`chrnorm/deployment-action`](https://github.com/chrnorm/deployment-action) | `v2.0.7` | `55729fcebec3d284f60f5bcabbd8376437d696b1` | `deployments: write` | Creates GitHub Deployments and tracks environment URLs |
 | **Git PR Release** | [`bakunyo/git-pr-release-action`](https://github.com/bakunyo/git-pr-release-action) | `v1.4` | `035b7151a53745c03b85c6274ab1ae4bc734eccd` | `contents: write`, `pull-requests: write`, `issues: write` | Automated release PR aggregating merged PR summaries |
 | **PR Deploy** | [`hngprojects/pr-deploy`](https://github.com/hngprojects/pr-deploy) | `V2.0.1` | `2f8b3e0dce07f0c6f7e6e80018dc52081a61b63b` | `contents: read`, `pull-requests: write` | Ephemeral containerized deployments for pull requests |
@@ -90,11 +89,8 @@ To prevent supply-chain attacks (such as tag mutation, compromised upstream acco
 | **Sync Branch Action** | [`LucasRuy/sync-branch-action`](https://github.com/LucasRuy/sync-branch-action) | `v1.2.0` | `2208081dfed383bf8e9c13ce862061a3e7a58239` | `contents: write` | Synchronizes and merges source branches into target destination branches |
 | **Generate Documentation** | [`vargiuscuola/genshdoc`](https://github.com/vargiuscuola/genshdoc) | `v1.0` | `0f2a1895670c474de679631a33eae9369743af5f` | `contents: read` | Automated documentation generation for shell scripts using shdoc |
 | **Safe Dependabot** | [`DiogoRibeiro7/safe-dependabot`](https://github.com/DiogoRibeiro7/safe-dependabot) | `v1.1.1` | `6108108e756497ce9c7b4e9e38d76fea453c1181` | `contents: read` | Validates Dependabot configuration against conservative dependency-update policies |
-| **Dependabot Helper** | [`onebalaban/DependabotHelper`](https://github.com/onebalaban/DependabotHelper) | `v1` | `9455093e7f3d2338e9eeb42984865e29660e3ad8` | `contents: read` | Records execution time and greets automated dependency maintainers |
 | **Dependabot Automerge** | [`invi5H/dependabot-automerge`](https://github.com/invi5H/dependabot-automerge) | `v1.0.0` | `aea0b2bd7e72af2f06118ce377821568046589f6` | `contents: write`, `pull-requests: write` | Automatically approves and merges Dependabot PRs based on update type |
 | **Dependabot Workflow Action** | [`GavinMeierSonos/dependabot-action`](https://github.com/GavinMeierSonos/dependabot-action) | `v1.10-beta` | `a0789e7b36fd4cf0ba2906e77568ae5deae85f95` | `contents: write`, `pull-requests: write` | Runs containerized Dependabot version updates within custom runner workflows |
-| **Dependabot Fetch Metadata** | [`dependabot/fetch-metadata`](https://github.com/dependabot/fetch-metadata) | `v3.1.0` | `25dd0e34f4fe68f24cc83900b1fe3fe149efef98` | `pull-requests: read` | Extracts structured metadata (semver, ecosystems, alerts) from Dependabot PRs |
-| **Dependabot Issue for PRs** | [`goatandsheep/dependabot-issue-action`](https://github.com/goatandsheep/dependabot-issue-action) | `v1.0.1` | `085384c6fc7247bf455bcd86178c6fc8a5ffc1d5` | `issues: write`, `pull-requests: read` | Automatically creates triage and tracking issues for incoming Dependabot PRs |
 | **Enable Automerge Dependabot** | [`halostatue/dependabot-automerge`](https://github.com/halostatue/dependabot-automerge) | `v1.0.1` | `61a7c53cf7dd144b2e874cb0bc163ed4d3a89f22` | `contents: write`, `pull-requests: write` | Enables GitHub Automerge for Dependabot PRs based on update type |
 | **Automatic Contrib PRs** | [`github/automatic-contrib-prs`](https://github.com/github/automatic-contrib-prs) | `v2.1.8` | `fbb93799968fd54783c29339b95e9fcf888c8709` | `contents: read`, `pull-requests: write` | Opens automated pull request for repositories missing CONTRIBUTING.md guidelines |
 | **Auto Update** | [`chinthakagodawita/autoupdate`](https://github.com/chinthakagodawita/autoupdate) | `v1.7.0` | `0707656cd062a3b0cf8fa9b2cda1d1404d74437e` | `contents: write`, `pull-requests: write` | Automatically updates pull request branches when changes land on base branch |
@@ -262,21 +258,6 @@ Synchronizes documentation from `docs/` to GitHub Wiki on push to `main`:
     strategy: clone
 ```
 
-### 3.2 PR Comment Trigger Workflow ([`.github/workflows/pr-comment-trigger.yml`](../.github/workflows/pr-comment-trigger.yml))
-
-Detects slash commands (e.g., `@deploy`, `/benchmark`, `/preview`, `/test`) on pull requests:
-
-```yaml
-- name: Check for deploy trigger
-  uses: Khan/pull-request-comment-trigger@edab8d9ba7759221187ef7120592a6fbfada0d18 # v1.1.0
-  id: check-deploy
-  with:
-    trigger: '@deploy'
-    reaction: rocket
-  env:
-    GITHUB_TOKEN: ${{ github.token }}
-```
-
 ### 3.3 Markdown Autodocs Workflow ([`.github/workflows/autodocs.yml`](../.github/workflows/autodocs.yml))
 
 Updates documentation tables and code blocks automatically:
@@ -398,12 +379,12 @@ Creates GitHub Releases automatically upon pushing SemVer `v*` tags:
     GITHUB_TOKEN: ${{ github.token }}
 ```
 
-### 3.11 Activity in Readme Workflow ([`.github/workflows/activity-readme.yml`](../.github/workflows/activity-readme.yml)) — *Decommissioned in PR #2085*
+### 3.11 Activity in Readme Workflow (`.github/workflows/activity-readme.yml`) — *Decommissioned in PR #2085*
 >
 > [!NOTE]
 > Decommissioned: The repository README's activity section is manually curated with governance documents (plans, ADRs, coverage). Furthermore, protected branch policies reject direct automated commits to `main`. Succeeded by automated status checks and weekly maintenance workflows.
 
-### 3.12 Renovate Bot Workflow ([`.github/workflows/renovate.yml`](../.github/workflows/renovate.yml))
+### 3.12 Renovate Bot Workflow (`.github/workflows/renovate.yml`)
 
 Self-hosted Renovate runner checking dependencies with dry-run support:
 
@@ -443,20 +424,6 @@ Exchanges app credentials for short-lived bot installation access tokens:
     app-id: ${{ secrets.APP_ID }}
     private-key: ${{ secrets.PRIVATE_KEY }}
     owner: ${{ inputs.owner || github.repository_owner }}
-```
-
-### 3.15 Dependabot Auto-Merge Workflow ([`.github/workflows/dependabot-auto-merge.yml`](../.github/workflows/dependabot-auto-merge.yml))
-
-Automatically evaluates, approves, and merges eligible Dependabot pull requests based on SemVer policies and un-spoofable actor verification:
-
-```yaml
-- name: Auto-Merge Dependabot PR
-  uses: fastify/github-action-merge-dependabot@73ec4cbb5e56df5591eae286972d5b2201ffe90f # v3.15.0
-  with:
-    github-token: ${{ secrets.GITHUB_TOKEN }}
-    target: ${{ inputs.target || 'any' }}
-    pr-number: ${{ inputs.pr_number || '' }}
-    merge-method: squash
 ```
 
 ### 3.16 PR Lint Action Workflow ([`.github/workflows/pr-lint.yml`](../.github/workflows/pr-lint.yml))
@@ -779,7 +746,7 @@ Generates comprehensive documentation for CI/CD workflow manifests:
     github-token: ${{ secrets.GITHUB_TOKEN }}
 ```
 
-### 3.43 Code Review by Gemini AI ([`.github/workflows/gemini-code-review-action.yml`](../.github/workflows/gemini-code-review-action.yml))
+### 3.43 Code Review by Gemini AI (`.github/workflows/gemini-code-review-action.yml`)
 
 Reviews pull requests and provides automated diff chunk analysis using the Gemini API:
 
@@ -797,7 +764,7 @@ Reviews pull requests and provides automated diff chunk analysis using the Gemin
     pull_request_diff: "dry-run-diff"
 ```
 
-### 3.44 Gemini Review Bot ([`.github/workflows/gemini-review-bot.yml`](../.github/workflows/gemini-review-bot.yml))
+### 3.44 Gemini Review Bot (`.github/workflows/gemini-review-bot.yml`)
 
 Provides interactive PR code reviews, inline thread commentary, and diff analysis:
 
@@ -821,19 +788,6 @@ Automatically commits changed files during workflow execution back to the reposi
   with:
     commit_message: "${{ inputs.commit_message || 'chore: automated file update' }}"
     file_pattern: ${{ inputs.file_pattern || '.' }}
-```
-
-### 3.46 Dependabot Auto Merge CLI ([`.github/workflows/dependabot-auto-merge-cli.yml`](../.github/workflows/dependabot-auto-merge-cli.yml))
-
-Automates approval and merge commands for Dependabot pull requests based on target semantic versioning:
-
-```yaml
-- name: Run Dependabot Auto Merge CLI
-  uses: ahmadnassri/action-dependabot-auto-merge@45fc124d949b19b6b8bf6645b6c9d55f4f9ac61a # v2.6.6
-  with:
-    github-token: ${{ secrets.GITHUB_TOKEN }}
-    command: ${{ inputs.command || 'squash and merge' }}
-    target: ${{ inputs.target || 'patch' }}
 ```
 
 ### 3.47 Autofix CI ([`.github/workflows/autofix.yml`](../.github/workflows/autofix.yml))
@@ -906,7 +860,7 @@ Scans pull requests and automatically applies conflict labels when head branches
     GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 ```
 
-### 3.53 Pipeline Healer ([`.github/workflows/pipeline-healer.yml`](../.github/workflows/pipeline-healer.yml))
+### 3.53 Pipeline Healer (`.github/workflows/pipeline-healer.yml`)
 
 AI-powered agent to diagnose and suggest remediation steps for failed pipeline steps:
 
@@ -918,7 +872,7 @@ AI-powered agent to diagnose and suggest remediation steps for failed pipeline s
     github-token: ${{ secrets.GITHUB_TOKEN }}
 ```
 
-### 3.54 The Auditor PR Reviewer ([`.github/workflows/the-auditor.yml`](../.github/workflows/the-auditor.yml))
+### 3.54 The Auditor PR Reviewer (`.github/workflows/the-auditor.yml`)
 
 Gemini-powered automated pull request reviewer and code quality auditor:
 
@@ -961,18 +915,6 @@ Automatically reviews and merges automated dependency update pull requests:
     github-token: ${{ secrets.GITHUB_TOKEN }}
 ```
 
-### 3.58 Auto Merge Bot ([`.github/workflows/auto-merge-bot.yml`](../.github/workflows/auto-merge-bot.yml))
-
-Merges pull requests matching target prefixes or labels when checks succeed:
-
-```yaml
-- name: Run Auto Merge Bot
-  uses: casassg/auto-merge-bot@5d2a038b1b9ac48a0ac698519001d3e6cd299747 # v0.3.6
-  with:
-    GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-    TAG: "automerge"
-```
-
 ### 3.59 Automatically Merge Pull Requests ([`.github/workflows/merge-pr.yml`](../.github/workflows/merge-pr.yml))
 
 Merges pull requests on demand or schedule based on target branch and merge method:
@@ -1010,7 +952,7 @@ Self-approves internal automation pull requests via GitHub App installation auth
     installationid: ${{ secrets.APP_INSTALLATION_ID }}
 ```
 
-### 3.62 Autolabeler CODEOWNERS ([`.github/workflows/autolabeler-codeowners.yml`](../.github/workflows/autolabeler-codeowners.yml))
+### 3.62 Autolabeler CODEOWNERS (`.github/workflows/autolabeler-codeowners.yml`)
 
 Labels pull requests based on path ownership mappings defined in `CODEOWNERS`:
 
@@ -1032,7 +974,7 @@ Reminds contributors to keep PR descriptions up to date when new commits are pus
     github-token: ${{ secrets.GITHUB_TOKEN }}
 ```
 
-### 3.64 AI Code Guard ([`.github/workflows/ai-code-guard.yml`](../.github/workflows/ai-code-guard.yml))
+### 3.64 AI Code Guard (`.github/workflows/ai-code-guard.yml`)
 
 Automated AI-assisted code review guardrail for pull requests:
 
@@ -1093,27 +1035,7 @@ Validates `.github/dependabot.yml` against conservative update policies and ecos
     detect-ecosystems: "false"
 ```
 
-### 3.69 Dependabot Helper ([`.github/workflows/dependabot-helper.yml`](../.github/workflows/dependabot-helper.yml))
-
-Records execution timestamps and greets automated dependency maintainers:
-
-```yaml
-- name: Run Dependabot Helper
-  uses: onebalaban/DependabotHelper@9455093e7f3d2338e9eeb42984865e29660e3ad8 # v1
-  with:
-    who-to-greet: "Dependabot"
-```
-
-### 3.70 Dependabot Automerge ([`.github/workflows/dependabot-automerge.yml`](../.github/workflows/dependabot-automerge.yml))
-
-Automatically reviews, approves, and merges eligible patch and minor Dependabot pull requests:
-
-```yaml
-- name: Automatically Merge Dependabot PRs
-  uses: invi5H/dependabot-automerge@aea0b2bd7e72af2f06118ce377821568046589f6 # v1.0.0
-```
-
-### 3.71 Dependabot Workflow Action ([`.github/workflows/dependabot-workflow.yml`](../.github/workflows/dependabot-workflow.yml))
+### 3.71 Dependabot Workflow Action (`.github/workflows/dependabot-workflow.yml`)
 
 Runs containerized Dependabot version update passes directly inside custom GitHub Actions workflows:
 
@@ -1124,42 +1046,6 @@ Runs containerized Dependabot version update passes directly inside custom GitHu
     repo-name: ${{ github.repository }}
     github-token: ${{ secrets.GITHUB_TOKEN }}
     registry-token: ${{ secrets.GITHUB_TOKEN }}
-```
-
-### 3.72 Dependabot Fetch Metadata ([`.github/workflows/dependabot-fetch-metadata.yml`](../.github/workflows/dependabot-fetch-metadata.yml))
-
-Extracts structured metadata (semver delta, ecosystems, alert CVSS, compatibility scores) from Dependabot pull requests:
-
-```yaml
-- name: Fetch Dependabot metadata
-  uses: dependabot/fetch-metadata@25dd0e34f4fe68f24cc83900b1fe3fe149efef98 # v3.1.0
-  with:
-    github-token: ${{ github.token }}
-    skip-verification: true
-```
-
-### 3.73 Dependabot Issue for PRs ([`.github/workflows/dependabot-issue.yml`](../.github/workflows/dependabot-issue.yml))
-
-Automatically creates triage and tracking issues for incoming Dependabot pull requests:
-
-```yaml
-- name: Create Dependabot Issue
-  uses: goatandsheep/dependabot-issue-action@085384c6fc7247bf455bcd86178c6fc8a5ffc1d5 # v1.0.1
-  env:
-    GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-```
-
-### 3.74 Enable Automerge for Dependabot ([`.github/workflows/enable-automerge-dependabot.yml`](../.github/workflows/enable-automerge-dependabot.yml))
-
-Enables GitHub native auto-merge for incoming Dependabot PRs based on target SemVer update rules:
-
-```yaml
-- name: Enable automerge via Dependabot Automerge
-  uses: halostatue/dependabot-automerge@61a7c53cf7dd144b2e874cb0bc163ed4d3a89f22 # v1.0.1
-  with:
-    repo-token: ${{ secrets.GITHUB_TOKEN }}
-    update-type: patch
-    merge-type: squash
 ```
 
 ### 3.75 Automatic Contrib PRs ([`.github/workflows/auto-contrib-pr.yml`](../.github/workflows/auto-contrib-pr.yml))
@@ -1208,7 +1094,7 @@ Generates dynamic Mermaid flowchart roadmaps from repository milestones and issu
     config_file: '.github/roadmap-styles.yml'
 ```
 
-### 3.78 Rational Test Automation Server ([`.github/workflows/rational-test-server.yml`](../.github/workflows/rational-test-server.yml))
+### 3.78 Rational Test Automation Server (`.github/workflows/rational-test-server.yml`)
 
 Executes enterprise test automation suites hosted on Rational Test Automation Server:
 
@@ -1269,7 +1155,7 @@ Generates SLSA Level 3 cryptographically signed provenance for build artifacts u
     upload-assets: true
 ```
 
-### 3.83 Dependfix Security Auto Fix ([`.github/workflows/dependfix-security-auto-fix.yml`](../.github/workflows/dependfix-security-auto-fix.yml))
+### 3.83 Dependfix Security Auto Fix (`.github/workflows/dependfix-security-auto-fix.yml`)
 
 Automates remediation and reporting for Dependabot & Code Scanning security alerts:
 
@@ -1283,7 +1169,7 @@ Automates remediation and reporting for Dependabot & Code Scanning security aler
     dry-run: "true"
 ```
 
-### 3.84 DependaFix AI Remediation ([`.github/workflows/dependafix-ai-remediation.yml`](../.github/workflows/dependafix-ai-remediation.yml))
+### 3.84 DependaFix AI Remediation (`.github/workflows/dependafix-ai-remediation.yml`)
 
 AI-powered agent to resolve breaking syntax and API changes introduced by dependency updates:
 
@@ -1376,7 +1262,7 @@ Configures canonical git author identity for automated bot commits (`github-acti
   uses: cli-stuff/setup-github-actions-bot@6f48e564efbb89283f4ec530312d3cfd23a95f58 # v0.1
 ```
 
-### 3.91 Auto Issue Bot Triage ([`.github/workflows/auto-issue-bot.yml`](../.github/workflows/auto-issue-bot.yml))
+### 3.91 Auto Issue Bot Triage (`.github/workflows/auto-issue-bot.yml`)
 
 Batch triage and management of repository issues across scheduled intervals:
 
@@ -1400,9 +1286,9 @@ Flexible bot author configuration supporting multiple service accounts (`github-
     bot: ${{ inputs.bot || 'github-actions' }}
 ```
 
-### 3.93 GitHub CI Bot Commands & Automation ([`.github/workflows/github-ci-bot.yml`](../.github/workflows/github-ci-bot.yml))
+### 3.93 GitHub CI Bot Commands & Automation ([`.github/workflows/comment-router.yml`](../.github/workflows/comment-router.yml), job `ci-bot`)
 
-Prow-style chat command automation and pull request lifecycle management (`/lgtm`, `/hold`, `/rebase`, `/cherry-pick`):
+Prow-style chat commands in PR and issue comments (`/lgtm`, `/hold`, `/rebase`, `/cherry-pick`):
 
 ```yaml
 - name: Run GitHub CI Bot
@@ -1439,7 +1325,7 @@ Compiles modular directory-level CODEOWNERS files into the canonical repository 
   uses: gmolau/codeowners@efba36333e402884498dc49d216d2f9612bd69a8 # v0.1.5
 ```
 
-### 3.96 GitHub Bot Auto-Answer ([`.github/workflows/github-bot-auto-answer.yml`](../.github/workflows/github-bot-auto-answer.yml))
+### 3.96 GitHub Bot Auto-Answer (`.github/workflows/github-bot-auto-answer.yml`)
 
 Auto-responds with contributor onboarding guidance and acknowledgement on new issue creation:
 
@@ -1453,7 +1339,7 @@ Auto-responds with contributor onboarding guidance and acknowledgement on new is
     add_labels: false
 ```
 
-### 3.97 PR Triage Bot ([`.github/workflows/pr-triage-bot.yml`](../.github/workflows/pr-triage-bot.yml))
+### 3.97 PR Triage Bot (`.github/workflows/pr-triage-bot.yml`)
 
 Triages incoming pull requests at birth: classifies change types, calculates risk scores, detects duplicate submissions, and generates author profiles:
 
@@ -1468,7 +1354,7 @@ Triages incoming pull requests at birth: classifies change types, calculates ris
     enable-contributor-profile: "true"
 ```
 
-### 3.98 AI PR Opener Bot ([`.github/workflows/ai-pr-opener-bot.yml`](../.github/workflows/ai-pr-opener-bot.yml))
+### 3.98 AI PR Opener Bot (`.github/workflows/ai-pr-opener-bot.yml`)
 
 Automates GitHub App-authenticated pull request creation, branching, drafting, and reviewer requests for autonomous agents:
 
@@ -1484,7 +1370,7 @@ Automates GitHub App-authenticated pull request creation, branching, drafting, a
     draft: ${{ inputs.draft }}
 ```
 
-### 3.99 Fixed Issues Labeler ([`.github/workflows/fixed-issues-labeler.yml`](../.github/workflows/fixed-issues-labeler.yml))
+### 3.99 Fixed Issues Labeler (`.github/workflows/fixed-issues-labeler.yml`)
 
 Labels issues referenced by merged/closed pull requests with configurable resolution tags (`fixed`):
 
@@ -1496,7 +1382,7 @@ Labels issues referenced by merged/closed pull requests with configurable resolu
     label: "fixed"
 ```
 
-### 3.100 Playwright Test Failure Triage Bot ([`.github/workflows/playwright-test-failure-triage-bot.yml`](../.github/workflows/playwright-test-failure-triage-bot.yml))
+### 3.100 Playwright Test Failure Triage Bot (`.github/workflows/playwright-test-failure-triage-bot.yml`)
 
 Analyzes failed Playwright JSON test execution reports using Gemini Flash Lite and comments root-cause explanations on pull requests:
 
@@ -1520,7 +1406,7 @@ Sets Git committer identity to `github-actions[bot]` at local, global, or system
     config-level: "local"
 ```
 
-### 3.102 Bot Check Action ([`.github/workflows/bot-check-action.yml`](../.github/workflows/bot-check-action.yml))
+### 3.102 Bot Check Action (`.github/workflows/bot-check-action.yml`)
 
 Verifies contributor authenticity on newly opened issues and pull requests to filter automated bot spam and apply verification tags:
 
@@ -1549,7 +1435,7 @@ Generates short-lived scoped installation tokens and configures Git author crede
     set-git-user: "true"
 ```
 
-### 3.104 AutoHeal-CI Multi-Agent Self-Healing ([`.github/workflows/autoheal-ci.yml`](../.github/workflows/autoheal-ci.yml))
+### 3.104 AutoHeal-CI Multi-Agent Self-Healing (`.github/workflows/autoheal-ci.yml`)
 
 Autonomous multi-agent CI/CD self-healing with AST-aware slicing, sandbox test reproduction, and patch generation:
 
@@ -1566,7 +1452,7 @@ Autonomous multi-agent CI/CD self-healing with AST-aware slicing, sandbox test r
     create_pr: "false"
 ```
 
-### 3.105 Pull Request Code Review Bot ([`.github/workflows/pull-request-code-review-bot.yml`](../.github/workflows/pull-request-code-review-bot.yml))
+### 3.105 Pull Request Code Review Bot (`.github/workflows/pull-request-code-review-bot.yml`)
 
 Automates comprehensive code reviews on PR diffs with LLM-backed analysis and constructive suggestions:
 
@@ -1587,7 +1473,7 @@ Quickly configures Git global committer identity for CI workflows using standard
   uses: drengskapur/gitbot-config@00aecab0a790b146951f9e0c48f564eaf26a9df6 # v1.1.2
 ```
 
-### 3.107 Add Reviewers to GitHub PR ([`.github/workflows/add-reviewers.yml`](../.github/workflows/add-reviewers.yml))
+### 3.107 Add Reviewers to GitHub PR (`.github/workflows/add-reviewers.yml`)
 
 Automatically assigns reviewers (`beer-sakthai`) to pull requests with self-author omission and configurable re-request rules:
 
@@ -1603,7 +1489,7 @@ Automatically assigns reviewers (`beer-sakthai`) to pull requests with self-auth
     re-request-when-approved: "false"
 ```
 
-### 3.108 Dependency Review ([`.github/workflows/dependency-review.yml`](../.github/workflows/dependency-review.yml))
+### 3.108 Dependency Review (`.github/workflows/dependency-review.yml`)
 
 Scans dependency manifest changes in pull requests and blocks newly introduced high/critical vulnerabilities:
 
@@ -1626,7 +1512,7 @@ Audits npm dependencies in `apps/sak_agent_dashboard` with `npm audit --audit-le
   run: npm audit --audit-level=high --omit=dev --workspaces=false
 ```
 
-### 3.110 GitHub Code Review Assistant ([`.github/workflows/github-code-review-assistant.yml`](../.github/workflows/github-code-review-assistant.yml))
+### 3.110 GitHub Code Review Assistant (`.github/workflows/github-code-review-assistant.yml`)
 
 Static analysis on pull requests to detect security issues, debug code, and quality anti-patterns across JS/TS/HTML/CSS/C# with inline comments and PR summaries:
 
@@ -1766,7 +1652,7 @@ Executes natural-language prompt instructions against GitHub Copilot CLI, captur
     upload-artifact: "true"
 ```
 
-### 3.120 CI Doctor Action ([`.github/workflows/ci-doctor.yml`](../.github/workflows/ci-doctor.yml))
+### 3.120 CI Doctor Action (`.github/workflows/ci-doctor.yml`)
 
 Audits repository GitHub Actions workflows for waste, cost inefficiency, and security anti-patterns, generating job summary metrics:
 
@@ -1841,7 +1727,7 @@ Runs automated vulnerability remediation via `npm audit fix` and opens a pull re
       apps/sak_agent_dashboard/package-lock.json
 ```
 
-### 3.125 Clean Engine Action ([`.github/workflows/clean-engine.yml`](../.github/workflows/clean-engine.yml))
+### 3.125 Clean Engine Action (`.github/workflows/clean-engine.yml`)
 
 Executes automated issue fixes, draft PR generation, and PR typo checking:
 
@@ -1854,7 +1740,7 @@ Executes automated issue fixes, draft PR generation, and PR typo checking:
     github-token: ${{ secrets.GITHUB_TOKEN }}
 ```
 
-### 3.126 Dependabot Risk Report Action ([`.github/workflows/dependabot-risk-report.yml`](../.github/workflows/dependabot-risk-report.yml))
+### 3.126 Dependabot Risk Report Action (`.github/workflows/dependabot-risk-report.yml`)
 
 Analyzes release notes and changelogs to evaluate real breaking and security risk for dependency updates:
 
@@ -1868,7 +1754,7 @@ Analyzes release notes and changelogs to evaluate real breaking and security ris
     fail-on: ${{ inputs.fail_on || 'none' }}
 ```
 
-### 3.127 PR-Agent Pro AI Reviewer Action ([`.github/workflows/ai-pr-reviewer.yml`](../.github/workflows/ai-pr-reviewer.yml))
+### 3.127 PR-Agent Pro AI Reviewer Action (`.github/workflows/ai-pr-reviewer.yml`)
 
 Performs automated AI-driven pull request reviews, security leak auditing, and one-click diff suggestions:
 
@@ -1986,7 +1872,7 @@ Synchronizes images and multi-architecture manifests across Docker Hub and conta
     override-multi-arch: ${{ inputs.override_multi_arch || 'true' }}
 ```
 
-### 3.134 PR Rules Checker ([`.github/workflows/pr-rules-checker.yml`](../.github/workflows/pr-rules-checker.yml))
+### 3.134 PR Rules Checker (`.github/workflows/pr-rules-checker.yml`)
 
 Validates incoming pull requests against repository checklist rules written in markdown (`.github/pr-rules.md`):
 
@@ -2017,7 +1903,7 @@ Enables AI model interaction and automated completions directly in GitHub Action
   uses: Pedro-Accarini/ActionsAI@d1c04accde6afc4af96818b956bd9772a0b71195 # v1.0.0
 ```
 
-### 3.137 AI Issue and Comment Moderator ([`.github/workflows/ai-moderator.yml`](../.github/workflows/ai-moderator.yml))
+### 3.137 AI Issue and Comment Moderator ([`.github/workflows/comment-router.yml`](../.github/workflows/comment-router.yml), job `moderate`)
 
 Automatically inspects new issues and comments using GitHub Models, tagging spam and filtering noise:
 

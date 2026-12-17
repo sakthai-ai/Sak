@@ -1,8 +1,8 @@
 # Managing Dependency Security in Sak
 
-**Document Version:** 1.0  
-**Effective Date:** 2026-11-18  
-**Owner:** SakJules · Master of Automation & CI/CD  
+**Document Version:** 1.0
+**Effective Date:** 2026-11-18
+**Owner:** SakJules · Master of Automation & CI/CD
 **Reference:** [GitHub Docs — Managing your dependency security](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/manage-your-dependency-security)
 
 ---
@@ -61,7 +61,7 @@ Our dependency security strategy employs defensive layers across the entire soft
 
 ## 3. Configuring the Dependency Review Action
 
-We use [actions/dependency-review-action](https://github.com/actions/dependency-review-action) pinned to an immutable commit SHA (`bbc44d14a204704ccc493733616cd1e93a0321ec` / v5.0.1) in [`.github/workflows/dependency-review.yml`](../.github/workflows/dependency-review.yml).
+We use [actions/dependency-review-action](https://github.com/actions/dependency-review-action) pinned to an immutable commit SHA (`bbc44d14a204704ccc493733616cd1e93a0321ec` / v5.0.1) in [`.github/workflows/ci.yml`](../.github/workflows/ci.yml).
 
 ### External Configuration File
 
@@ -186,20 +186,14 @@ GitHub Dependabot alerts and security updates are prioritized using risk-based c
 
 We automate safe dependency updates through specialized workflows:
 
-1. **Metadata Extraction (`dependabot/fetch-metadata`)**:
-   - Workflow: [`.github/workflows/dependabot-fetch-metadata.yml`](../.github/workflows/dependabot-fetch-metadata.yml).
-   - Uses `dependabot/fetch-metadata@25dd0e34f4fe68f24cc83900b1fe3fe149efef98` (pinned to v3.1.0) to extract structured outputs from Dependabot pull requests, including:
-     - `steps.dependabot-metadata.outputs.update-type` (e.g. `version-update:semver-patch`, `version-update:semver-minor`, `version-update:semver-major`)
-     - `steps.dependabot-metadata.outputs.dependency-names` (comma-separated list of changed dependencies)
-     - `steps.dependabot-metadata.outputs.package-ecosystem` (e.g. `uv`, `npm`, `github-actions`, `docker`)
-     - `steps.dependabot-metadata.outputs.alert-state` and vulnerability details.
-   - Enables fine-grained conditional logic and automated label or review assignment.
+1. **Review label**:
+   - Workflow: [`.github/workflows/labeler.yml`](../.github/workflows/labeler.yml).
+   - `labeler.yml` labels every PR, Dependabot's and forks' included, `ready-for-beer`.
+   - Nothing merges a Dependabot PR automatically: Beer reviews and merges each one.
 
-2. **Auto-Merge**:
-   - Workflows: [`.github/workflows/dependabot-auto-merge.yml`](../.github/workflows/dependabot-auto-merge.yml), [`.github/workflows/safe-dependabot.yml`](../.github/workflows/safe-dependabot.yml), and [`.github/workflows/enable-automerge-dependabot.yml`](../.github/workflows/enable-automerge-dependabot.yml).
-   - Evaluates if the PR is authored by `dependabot[bot]`.
-   - Confirms all required CI checks (`ci.yml`, `repository-security-quality.yml`) pass.
-   - Merges automatically using GitHub's auto-merge facility.
+2. **Configuration check**:
+   - Workflow: [`.github/workflows/safe-dependabot.yml`](../.github/workflows/safe-dependabot.yml).
+   - Runs when `.github/dependabot.yml` changes and checks it against the safe-update policy.
 
 3. **Operator Commands**:
    - `@dependabot rebase`: Re-aligns a stale PR against latest `main`.
