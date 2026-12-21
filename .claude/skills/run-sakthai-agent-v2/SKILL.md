@@ -12,7 +12,7 @@ the CLI, the zero-cost agent preflight, the web API, and a live MCP roundtrip
 in a throwaway home — no API key or network needed.
 
 All paths are relative to the repo root. **The package source lives at
-`personas/sakthai/sakthai/`** (see `[tool.setuptools.packages.find]` in
+`personas/sakthai/`** (see `package-dir` under `[tool.setuptools]` in
 `pyproject.toml`), not at a root-level `sakthai/` — edit there.
 
 ## Prerequisites
@@ -104,7 +104,7 @@ kill %1
 ## Test
 
 ```bash
-uv run pytest tests/ -q -m "not integration"   # ~1.2k hermetic tests, ~80s
+uv run pytest tests/ -m "not integration"   # ~6.4k hermetic tests, ~4 min
 ```
 
 Integration tests (`-m integration`) hit real Anthropic/Ollama endpoints and
@@ -154,4 +154,4 @@ self-skip when no credential/endpoint is set.
   credential). `--dry-run` reports the same problem as `runnable: no` and also
   exits 1; it never calls the API, so a placeholder key is enough to preflight.
 - **pytest interrupted with dozens of collection errors**: you ran it from
-  the repo root without scoping. Use `uv run pytest tests/ -q`.
+  the repo root without scoping. Use `uv run pytest tests/`.
